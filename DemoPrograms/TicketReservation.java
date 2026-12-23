@@ -18,19 +18,7 @@ public class TicketReservation {
 
     static int totalSeats = 10;
 
-    static ArrayList<Passenger> confirmed = new ArrayList<>();
-    static Queue<Passenger> waiting = new LinkedList<>();
 
-    static void bookTicket(int id, String name) {
-        Passenger p = new Passenger(id, name);
-        if (confirmed.size() < totalSeats) {
-            confirmed.add(p);
-            System.out.println("Ticket confirmed For ID: "+id);
-        } else {
-            waiting.offer(p);
-            System.out.println(id+" to waiting list.");
-        }
-    }
 
     static void search(int id) {
         for (Passenger p : confirmed) {
