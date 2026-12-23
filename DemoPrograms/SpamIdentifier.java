@@ -6,7 +6,6 @@ import java.util.*;
 public class SpamIdentifier {
 
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
 
         int size = Integer.parseInt(sc.nextLine());
