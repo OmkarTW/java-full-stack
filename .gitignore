@@ -1,8 +1,8 @@
-
 # IntelliJ IDEA
 .idea/
+*.iml
 
-# Compiled Java files
+# Java compiled files
 *.class
 
 # Build output
@@ -12,5 +12,3 @@ target/
 # Temporary files
 *.log
 *.tmp
-
-*.iml
